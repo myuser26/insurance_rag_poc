@@ -1,0 +1,21 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+
+# Generated local vector indexes (rag_data/, rag_data_dense/, ...)
+rag_data*/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+.env
